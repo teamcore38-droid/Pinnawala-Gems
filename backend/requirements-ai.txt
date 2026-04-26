@@ -1,0 +1,3 @@
+# TensorFlow is required for /api/predict-gem.
+# Use Python 3.11 or 3.12 if your current Python version does not have compatible wheels.
+tensorflow
